@@ -1,11 +1,10 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
-	"version": "1.0.0",
+	"id": "concert-archives-mirror",
+	"name": "Concert Archives Mirror",
+	"version": "0.1.0",
 	"minAppVersion": "0.15.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"description": "Mirror your Concert Archives concert history as notes in your vault.",
+	"author": "Diego Vicente",
+	"authorUrl": "https://github.com/diego-vicente",
 	"isDesktopOnly": false
 }
